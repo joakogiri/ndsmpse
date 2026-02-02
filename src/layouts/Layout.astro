@@ -1,0 +1,64 @@
+---
+import '../styles/global.css'
+---
+
+<html lang='en'>
+  <head>
+    <meta charset='utf-8' />
+    <link
+      rel='icon'
+      type='image/svg+xml'
+      href='/favicon.svg'
+    />
+    <link
+      rel='icon'
+      href='/favicon.ico'
+    />
+    <meta
+      name='viewport'
+      content='width=device-width'
+    />
+    <meta
+      name='generator'
+      content={Astro.generator}
+    />
+    <title>NDSMPSE</title>
+    <!-- MailerLite Universal -->
+    <script>
+      ;(function (w, d, e, u, f, l, n) {
+        ;((w[f] =
+          w[f] ||
+          function () {
+            ;(w[f].q = w[f].q || []).push(arguments)
+          }),
+          (l = d.createElement(e)),
+          (l.async = 1),
+          (l.src = u),
+          (n = d.getElementsByTagName(e)[0]),
+          n.parentNode.insertBefore(l, n))
+      })(
+        window,
+        document,
+        'script',
+        'https://assets.mailerlite.com/js/universal.js',
+        'ml'
+      )
+      ml('account', '1838476')
+    </script>
+    <!-- End MailerLite Universal -->
+  </head>
+
+  <body class='font-sans text-gray-900 bg-amber-50'>
+    <main class='flex flex-col p-8 gap-8 items-center'>
+      <slot />
+    </main>
+  </body>
+  <footer class='w-full text-center text-sm text-gray-500 bg-gray-900 py-4'>
+    &copy; {new Date().getFullYear()} NDSMPSE. Todos los derechos reservados.
+    <div class='flex gap-2 items-center justify-center mt-2'>
+      <a href='/tyc'>Términos y condiciones</a> | <a
+        href='/politica-de-privacidad'>Política de privacidad</a
+      >
+    </div>
+  </footer>
+</html>

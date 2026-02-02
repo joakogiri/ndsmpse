@@ -1,17 +1,44 @@
 ---
-
+import Layout from '../layouts/Layout.astro'
+import Form from '../components/Form.astro'
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+  <h1 class='font-black text-3xl text-center'>
+    Esto NO ES un newsletter de marketing.
+  </h1>
+  <section class='flex flex-col md:gap-4 gap-6 max-w-[615px]'>
+    <p>Vivimos en el mundo real.</p>
+    <p>Donde las personas tienen trabajos normales.</p>
+    <p>Ideas.</p>
+    <p>Proyectos que hacen cosas y cambian vidas.</p>
+    <p>O que fracasan y cambian vidas.</p>
+    <p>No te prometo llegar a 100 mil seguidores.</p>
+    <p>Ni facturar una fortuna antes de los 30, 40 o 50.</p>
+    <p>Tampoco vivo en Dubai. Aunque prefiero la Cordillera.</p>
+    <p>Todos los días leo, pienso, analizo y escribo un mail corto.</p>
+    <p>No sobre personas puntuales.</p>
+    <p>Aunque podría ser.</p>
+    <p>Más bien sobre cómo se construye un nombre.</p>
+    <p>Y cómo se sostiene. O no.</p>
+    <p>
+      Son <span class='italic'
+        >notas diarias sobre marcas personales, sistemas y estrategia.</span
+      >
+    </p>
+    <p>Pensadas en vivo.</p>
+    <p>Sin promesas.</p>
+    <p>
+      Si estás en el proceso de entender que estás haciendo, esto probablemente
+      te haga compañía y te de algunas ideas.
+    </p>
+    <p>
+      Si buscás recetas, crecimiento rápido o validación externa, no te
+      suscribas.
+    </p>
+    <p>No pasa nada.</p>
+  </section>
+  <section class='m-8'>
+    <Form />
+  </section>
+</Layout>
